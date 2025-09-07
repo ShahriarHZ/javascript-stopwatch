@@ -1,0 +1,42 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: antiquewhite;
+}
+#myH1{
+    font-size: 4em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: blueviolet;
+}
+#container{
+    text-align: center;
+    font-size: 3em;
+    border: solid 2px;
+    padding: 10px 15px;
+    border-radius: 5px;
+background-color: aliceblue;
+}
+button{
+    font-size: 0.5em;
+    border-radius: 4px;
+    color: rgb(0, 0, 0);
+}
+#startbtn{
+    background-color: rgb(171, 231, 184);
+}
+#startbtn:hover{
+    background-color: rgb(28, 156, 55);
+}
+#stopbtn{
+    background-color: rgb(212, 74, 10);
+}
+#stopbtn:hover{
+    background-color: rgb(16, 87, 145);
+}
+#resetbtn{
+    background-color: rgb(218, 231, 171);
+}
+#resetbtn:hover{
+    background-color: rgb(152, 28, 156);
+}
